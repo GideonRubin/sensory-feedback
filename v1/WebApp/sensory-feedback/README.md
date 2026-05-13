@@ -57,7 +57,7 @@ npm run preview
 
 ## Architecture
 
-![Architecture](./architecture.jpg)
+![Architecture](./Architecture.jpg)
 
 ### Overview
 The system architecture ties together the Web Application, the ESP32 Hardware, and Cloud Storage.
